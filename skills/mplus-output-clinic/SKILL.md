@@ -6,7 +6,7 @@ description_en: Mplus output interpretation and diagnostics — fixed fit-index 
 display_name: "Mplus 输出解读"
 display_name_en: "Mplus Output Clinic"
 category: "学术研究"
-version: "1.0.0"
+version: "1.0.1"
 author: Xing Bu
 ---
 

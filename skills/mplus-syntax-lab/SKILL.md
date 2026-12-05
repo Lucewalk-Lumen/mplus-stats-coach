@@ -6,7 +6,7 @@ description_en: Mplus syntax explanation, generation, and .inp code review — c
 display_name: "Mplus 语法实验室"
 display_name_en: "Mplus Syntax Lab"
 category: "学术研究"
-version: "1.0.0"
+version: "1.0.1"
 author: Xing Bu
 ---
 

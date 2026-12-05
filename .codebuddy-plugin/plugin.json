@@ -2,11 +2,11 @@
   "name": "mplus-stats-coach",
   "plugin": "mplus-stats-coach",
   "expertType": "agent",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "An Mplus learning agent that explains syntax, reviews .inp code, interprets output, advises on model choice, and diagnoses warnings and errors, with every claim traceable to a source.",
   "author": {
-    "name": "Xing Bu",
-    "email": "347014200+Lucewalk@users.noreply.github.com"
+    "name": "Xing",
+    "email": "buxing@gdufe.edu.cn"
   },
   "agents": [
     "./agents/mplus-stats-coach.md"
@@ -22,7 +22,7 @@
     "en": "Moliu"
   },
   "profession": {
-    "zh": "Mplus 统计教练",
+    "zh": "Mplus统计教练",
     "en": "Mplus Stats Coach"
   },
   "displayDescription": {

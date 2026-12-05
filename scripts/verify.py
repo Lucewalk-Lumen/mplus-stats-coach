@@ -27,7 +27,6 @@ import os
 import py_compile
 import re
 import struct
-import subprocess
 import sys
 import tempfile
 

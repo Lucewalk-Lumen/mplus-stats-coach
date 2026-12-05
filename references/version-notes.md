@@ -16,16 +16,9 @@
 
 ### 1.1 为什么「9.1」与「9.1.1」要分开记【实测】
 
-官方版本历史页（`statmodel.com/verhistory.shtml`，页面日期 2026-10-07）逐字原文：
-
-```
-Mplus Version 9.1.1, September 16, 2026
-Mplus Version 9.1.1 is now available.  Mplus Version 9.1.1 includes corrections to
-minor problems that have been found since the release of Version 9.1 in May 2026.
-Mplus Version 9.1, May 19, 2026
-The Version 9.1 Mplus Language Addendum can be found on the website along with the
-Mplus Version 8 User's Guide.
-```
+官方版本历史页（`statmodel.com/verhistory.shtml`，页面日期 2026-10-07）载明两条事实【实测】：
+9.1.1 于 2026-09-16 发布，性质为对 9.1 已知小问题的修正；9.1 于 2026-05-19 发布，
+其语言增补仍名为 Version 9.1，并与 Version 8 User's Guide 并列。此处只记结论与出处锚点，不转载原文。
 
 | 事实 | 含义 |
 |---|---|
@@ -64,12 +57,7 @@ Mplus Version 8 User's Guide.
 
 ## 二、TECH8 可用性（**本轮实测最反直觉的一条**）
 
-官方消息原文（`warning-library.jsonl` · `W07`，5 份命中）：
-
-```
-TECH8 option is available only with analysis types MIXTURE, RANDOM, or TWOLEVEL
-with estimators ML, MLF, or MLR or ALGORITHM=INTEGRATION. Request for TECH8 is ignored.
-```
+官方消息要点（`warning-library.jsonl` · `W07`，5 份命中）【实测】：TECH8 仅在 MIXTURE / RANDOM / TWOLEVEL 等分析类型配合 ML / MLF / MLR 或积分算法时可用，其余请求会被忽略。此处只记要点与出处，不转载原文。
 
 **它看起来像一条「组合规则」，实测却不完全如此。**
 

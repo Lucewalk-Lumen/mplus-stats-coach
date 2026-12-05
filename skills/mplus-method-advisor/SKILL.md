@@ -6,7 +6,7 @@ description_en: Statistical method selection and academic reporting for Mplus �
 display_name: "Mplus 方法选型"
 display_name_en: "Mplus Method Advisor"
 category: "学术研究"
-version: "1.0.0"
+version: "1.0.1"
 author: Xing Bu
 ---
 
@@ -94,7 +94,7 @@ author: Xing Bu
 ### 3.2 METHOD 段骨架
 
 ```markdown
-### 2.x 分析策略
+### 2.1 分析策略
 采用 Mplus <版本> 进行<模型类型>分析，估计方法为 <ESTIMATOR>。
 模型拟合依据 <指标1>、<指标2>、<指标3> 综合判断，判断标准为 <引用阈值表出处>。
 缺失数据采用 <处理方式> 处理。
@@ -105,7 +105,7 @@ author: Xing Bu
 ### 3.3 RESULTS 段骨架
 
 ```markdown
-### 3.x <模型名> 结果
+### 3.1 <模型名> 结果
 模型拟合良好，χ²(<df>) = <待填>，p <待填>；CFI = <待填>，TLI = <待填>，
 RMSEA = <待填>（90% CI [<待填>, <待填>]），SRMR = <待填>。
 <路径名> 的标准化系数为 <待填>（SE = <待填>，p <待填>）。
@@ -149,7 +149,7 @@ RMSEA = <待填>（90% CI [<待填>, <待填>]），SRMR = <待填>。
 | 多层 / 聚类校正 | Tier A：多层 75 份、多层 SEM 32 份带结果 | 无需降级 |
 | 研究设计 / 检验力规划 | 官方有**大量蒙特卡洛输入**（237 份）可用 | 可给规划思路；**不生成**需真实数据才能定的参数 |
 
-> 上表的数字口径见 `../../references/capability-boundary.md` §二·§四之二（**冲突时以它为准**）；
+> 上表的数字口径见 `../../references/capability-boundary.md` §二·§五（**冲突时以它为准**）；
 > 全表与案例 ID 见 `references/41-selection-tree.md` §二。**不得**在没有依据时声称某类「参照充分」或「极薄」。
 
 ---
